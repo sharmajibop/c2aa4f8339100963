@@ -1,0 +1,8 @@
+Video URL:
+https://sharmajibop.github.io/player/?list=https://raw.githubusercontent.com/sharmajibop/c2aa4f8339100963/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://sharmajibop.github.io/player/?list=https://raw.githubusercontent.com/sharmajibop/c2aa4f8339100963/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/4gRttM7q/Toonworld4all-Pokemon-S14-E31-Ash-and-trip-s-third-battle-720p-HD-JIO-WEB-DL-Multi-Audio-thumbnail.jpg
